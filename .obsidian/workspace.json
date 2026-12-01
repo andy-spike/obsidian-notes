@@ -63,7 +63,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -224,10 +224,10 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "3673d2a9c5114530",
+  "active": "bb840361e61a3d0d",
   "lastOpenFiles": [
-    "excalidraw/Drawing 2026-11-23 16.46.45.excalidraw.md",
     "notes/Untitled 2.md",
+    "excalidraw/Drawing 2026-11-23 16.46.45.excalidraw.md",
     "notes/Untitled 1.md",
     "assets/AI Engineering book.pdf",
     "AGENTS.md",
