@@ -49,6 +49,18 @@
             }
           },
           {
+            "id": "4335a90bde04dd47",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "excalidraw/Organización de rol en CTW.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Organización de rol en CTW.excalidraw"
+            }
+          },
+          {
             "id": "3673d2a9c5114530",
             "type": "leaf",
             "state": {
@@ -63,7 +75,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -224,10 +236,11 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "bb840361e61a3d0d",
+  "active": "4335a90bde04dd47",
   "lastOpenFiles": [
-    "notes/Untitled 2.md",
     "excalidraw/Drawing 2026-11-23 16.46.45.excalidraw.md",
+    "excalidraw/Organización de rol en CTW.excalidraw.md",
+    "notes/Untitled 2.md",
     "notes/Untitled 1.md",
     "assets/AI Engineering book.pdf",
     "AGENTS.md",
@@ -271,7 +284,6 @@
     "Book notes/Advice on Upskilling/If you’re struggling to stick with demanding forms of practice, then….md",
     "Book notes/Advice on Upskilling.md",
     "Book notes/Advice on Upskilling/That’s the deal. That’s the kind of coach you’re picking with this book. A….md",
-    "excalidraw/Drawing 2026-04-20 11.19.49.excalidraw.md",
     "Untitled.canvas"
   ]
 }
