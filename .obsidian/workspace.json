@@ -80,12 +80,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notes/Text.md",
+                "file": "notes/Undefined.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Text"
+              "title": "Undefined"
             }
           },
           {
@@ -267,7 +267,7 @@
   "active": "4c37b680c84e1eb7",
   "lastOpenFiles": [
     "notes/Temp.md",
-    "notes/Text.md",
+    "notes/Undefined.md",
     "excalidraw/Organización de rol en CTW.excalidraw.md",
     "excalidraw/Drawing 2026-11-23 16.46.45.excalidraw.md",
     "notes/Untitled 2.md",

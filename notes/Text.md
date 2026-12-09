@@ -1,4 +1,0 @@
----
-notebook: "[[Escritos]]"
-tags:
----
