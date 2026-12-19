@@ -78,14 +78,15 @@
             "id": "4c37b680c84e1eb7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "reader-plugin-pdf",
               "state": {
-                "file": "notes/Undefined.md",
-                "mode": "source",
-                "source": false
+                "file": "assets/AI Engineering book.pdf",
+                "zoom": 1.110037050304376,
+                "page": 119,
+                "offset": 0.892
               },
-              "icon": "lucide-file",
-              "title": "Undefined"
+              "icon": "book-open",
+              "title": "AI Engineering book"
             }
           },
           {
@@ -247,8 +248,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 367.82818603515625,
-    "collapsed": true
+    "width": 367.82818603515625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -266,8 +266,9 @@
   },
   "active": "4c37b680c84e1eb7",
   "lastOpenFiles": [
-    "notes/Temp.md",
+    "Book notes/AI Engineering book notes.md",
     "notes/Undefined.md",
+    "notes/Temp.md",
     "excalidraw/Organización de rol en CTW.excalidraw.md",
     "excalidraw/Drawing 2026-11-23 16.46.45.excalidraw.md",
     "notes/Untitled 2.md",
@@ -311,7 +312,6 @@
     "Book notes/Advice on Upskilling/If I've learned anything about habit formation and maintenance, it's that….md",
     "Book notes/Advice on Upskilling/Unless you have a ridiculous amount of intrinsic motivation, it's just a lot of….md",
     "Book notes/Advice on Upskilling/Once you get to that point, you’ve built a habit, and you need to do everything….md",
-    "Book notes/Advice on Upskilling/If you’re struggling to stick with demanding forms of practice, then….md",
     "Untitled.canvas"
   ]
 }
