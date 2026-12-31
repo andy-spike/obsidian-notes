@@ -78,15 +78,17 @@
             "id": "4c37b680c84e1eb7",
             "type": "leaf",
             "state": {
-              "type": "reader-plugin-pdf",
+              "type": "markdown",
               "state": {
-                "file": "assets/AI Engineering book.pdf",
-                "zoom": 1.0985487450148381,
-                "page": 131,
-                "offset": 1.013
+                "file": "AGENTS.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "book-open",
-              "title": "AI Engineering book"
+              "icon": "lucide-file",
+              "title": "AGENTS"
             }
           },
           {
@@ -146,8 +148,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 283.5,
-    "collapsed": true
+    "width": 283.5
   },
   "right": {
     "id": "f2d742e890d3afa5",
@@ -266,6 +267,7 @@
   },
   "active": "4c37b680c84e1eb7",
   "lastOpenFiles": [
+    "assets/AI Engineering book.pdf",
     "Book notes/AI Engineering book notes.md",
     "notes/Undefined.md",
     "notes/Temp.md",
@@ -273,7 +275,6 @@
     "excalidraw/Drawing 2026-11-23 16.46.45.excalidraw.md",
     "notes/Untitled 2.md",
     "notes/Untitled 1.md",
-    "assets/AI Engineering book.pdf",
     "AGENTS.md",
     "excalidraw/Colombiatech Bridge - Cifras para la junta.excalidraw.md",
     "excalidraw/_bridge-final.png",
@@ -311,7 +312,6 @@
     "Book notes/Advice on Upskilling/Hardcore skill development is also one of the greatest social mobility hacks.md",
     "Book notes/Advice on Upskilling/If I've learned anything about habit formation and maintenance, it's that….md",
     "Book notes/Advice on Upskilling/Unless you have a ridiculous amount of intrinsic motivation, it's just a lot of….md",
-    "Book notes/Advice on Upskilling/Once you get to that point, you’ve built a habit, and you need to do everything….md",
     "Untitled.canvas"
   ]
 }
